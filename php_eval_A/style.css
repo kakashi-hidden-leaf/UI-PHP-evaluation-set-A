@@ -1,0 +1,68 @@
+body {
+    background-color: #f4f9f4;
+}
+
+.auth-box {
+    max-width: 520px;
+    margin: 40px auto;
+}
+
+.login-box {
+    max-width: 420px;
+    margin: 70px auto;
+}
+
+.carousel-item img {
+    height: 360px;
+    object-fit: cover;
+}
+
+.carousel-caption {
+    background-color: rgba(0, 0, 0, 0.55);
+    border-radius: 8px;
+}
+
+.table-responsive {
+    padding: 8px 12px;
+}
+
+.plant-table {
+    border-collapse: separate;
+    border-spacing: 0 6px;
+}
+
+.plant-table thead th {
+    background: linear-gradient(90deg, #1b5e20, #2e7d32, #43a047, #66bb6a, #1b5e20);
+    background-size: 300% 300%;
+    animation: gradientMove 6s ease infinite;
+    color: #ffffff;
+    border: none;
+    white-space: nowrap;
+}
+
+@keyframes gradientMove {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+.plant-table tbody tr {
+    background-color: #ffffff;
+    transition: transform 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.plant-table tbody tr:hover {
+    background-color: #e8f5e9;
+    transform: scale(1.008) translateY(-3px);
+    box-shadow: 0 4px 12px rgba(27, 94, 32, 0.2);
+}
+
+.plant-table tbody td {
+    vertical-align: middle;
+}
